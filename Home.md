@@ -1,1 +1,13 @@
-A short tutorial on how to use Ragno's Wool Elevator data pack.
+Table of Contents
+• [How to Make an Elevator]()
+• [Modifying Elevator Blocks]()
+
+# How to Make an Elevator
+
+Making an elevator is simple. Simply place any number of wool blocks on the same x and z coordinates at different heights with the bottom-most wool block having an end stone block beneath it. Then crouch or jump to go up or down the elevator respectively. If you are in any way confused see the image below:
+
+![Elevator](https://user-images.githubusercontent.com/45372869/157816148-a2263cca-b869-4027-8bff-4737cea43402.png)
+
+# Modifying Elevator Blocks
+
+If you are using this data pack and would like to change which blocks can be turned into elevators then you are in luck! Simply find [this](https://github.com/RagtimeGal/Wool-Elevator/blob/main/datapack/data/rag_we/tags/blocks/elevator.json) file in the data pack and add whatever blocks you would like to work as elevators to the block tag.
