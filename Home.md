@@ -1,4 +1,4 @@
-Table of Contents
+Table of Contents:
 
 - [How to Make an Elevator](https://github.com/RagtimeGal/Wool-Elevator/wiki#how-to-make-an-elevator)
 - [Modifying Elevator Blocks](https://github.com/RagtimeGal/Wool-Elevator/wiki#modifying-elevator-blocks)
@@ -7,9 +7,10 @@ Table of Contents
 
 # How to Make an Elevator
 
-Making an elevator is simple. Simply place any number of wool blocks on the same x and z coordinates at different heights with the bottom-most wool block having an end stone block beneath it. Then crouch or jump to go up or down the elevator respectively. If you are in any way confused see the image below:
+Making an elevator is simple. Simply place any number of wool blocks on the same x and z coordinates at different heights with the bottom-most wool block having an end stone block beneath it. Then crouch or jump to go up or down the elevator respectively. If you are in any way confused see the image below for an example:
 
-![Elevator](https://user-images.githubusercontent.com/45372869/157816148-a2263cca-b869-4027-8bff-4737cea43402.png)
+![Example of an elevator](https://user-images.githubusercontent.com/45372869/157816566-c586b75e-e5bd-4a59-b97a-7358edad2e7e.png)
+
 
 # Modifying Elevator Blocks
 
