@@ -1,6 +1,8 @@
 Table of Contents
+
 • [How to Make an Elevator](https://github.com/RagtimeGal/Wool-Elevator/wiki#how-to-make-an-elevator)
-• [Modifying Elevator Blocks]()
+
+• [Modifying Elevator Blocks](https://github.com/RagtimeGal/Wool-Elevator/wiki#modifying-elevator-blocks)
 
 # How to Make an Elevator
 
