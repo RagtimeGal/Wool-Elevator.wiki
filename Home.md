@@ -11,6 +11,7 @@ Making an elevator is simple. Simply place any number of wool blocks on the same
 
 ![Example of an elevator](https://user-images.githubusercontent.com/45372869/157816566-c586b75e-e5bd-4a59-b97a-7358edad2e7e.png)
 
+Any color wool block can be used to make an elevator. No matter the color it will not create separate elevators, AKA if you have orange wool above white wool jumping on the bottom while wool will still take you to the above orange wool.
 
 # Modifying Elevator Blocks
 
